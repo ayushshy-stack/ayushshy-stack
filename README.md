@@ -20,7 +20,7 @@ My interests include AI/ML, backend systems, cloud technologies, and software de
 
 <td width="35%" align="center">
 
-<img width="200" height="200" alt="Image" src="https://github.com/user-attachments/assets/15f5e95d-abd9-4047-9fd3-efac6739a7ad" />
+<img width="736" height="414" alt="Image" src="https://github.com/user-attachments/assets/0a9fba08-58e0-4fc4-a68f-1f52df7f2126" />
 
 </td>
 </tr>
