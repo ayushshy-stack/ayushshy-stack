@@ -12,9 +12,10 @@
 
 # Hi 👋 I’m Ayush
 
-I'm a BTech student who loves building things from scratch and exploring how technology works behind the scenes. Whether it's developing applications, automating workflows, or experimenting with AI, I enjoy turning concepts into working solutions.
+Hi 👋 I'm Ayush.
 
-My interests include AI/ML, backend systems, cloud technologies, and software development. I see every project as an opportunity to learn, solving problems, and creating something meaningful.
+Driven by curiosity, I enjoy exploring how technology works beneath the surface and turning ideas into real-world solutions. From AI and backend development to cloud technologies and automation, I enjoy building, experimenting, and learning through every project. I'm constantly exploring new technologies, believing that every challenge is an opportunity to grow as an engineer.
+
 
 </td>
 
