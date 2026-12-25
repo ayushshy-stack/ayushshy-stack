@@ -10,11 +10,20 @@
 <tr>
 <td width="65%" valign="top">
 
-# Hi 👋 I’m Ayush
+### `$ whoami`
 
-Hi 👋 I'm Ayush.
+```yaml
+name: Ayush
+alias: AYXM
+role: CS Student (AI/ML)
+interests:
+  - Artificial Intelligence
+  - Backend Engineering
+  - Cloud & Automation
+currently: Building projects and exploring new technologies
+```
 
-Driven by curiosity, I enjoy exploring how technology works beneath the surface and turning ideas into real-world solutions. From AI and backend development to cloud technologies and automation, I enjoy building, experimenting, and learning through every project. I'm constantly exploring new technologies, believing that every challenge is an opportunity to grow as an engineer.
+I prefer learning by building things, experimenting with ideas, and understanding how systems work under the hood.
 
 
 </td>
