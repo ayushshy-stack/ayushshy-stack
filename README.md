@@ -10,9 +10,9 @@
 <tr>
 <td width="65%" valign="top">
 
-### `$ whoami`
+### WHO AM I ?
 
-```yaml
+```
 name: Ayush
 alias: AYXM
 role: CS Student (AI/ML)
